@@ -31,9 +31,9 @@ def predict_diabetes(
 
     # Output
     if prediction == 1:
-        return "⚠️ High Risk of Diabetes"
+        return "High Risk of Diabetes"
     else:
-        return "✅ Low Risk (No Diabetes)"
+        return "Low Risk (No Diabetes)"
 
 # Gradio Interface Inputs
 inputs = [
